@@ -1,0 +1,7 @@
+*/*
+!*.vhdl
+*.qpf
+*.txt
+*.qsf
+*.qws
+*.bak
